@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1320" viewBox="0 0 1100 1320">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#243247"/></marker></defs>
+<rect width="1100" height="1320" fill="#fff"/>
+<style>
+text{font-family:Arial,sans-serif;fill:#182536;font-size:23px}
+.small{font-size:19px}.node{fill:#eef4fb;stroke:#294b70;stroke-width:3}.decision{fill:#fff4d8;stroke:#946b17;stroke-width:3}.line{fill:none;stroke:#243247;stroke-width:3;marker-end:url(#arrow)}
+</style>
+<text x="550" y="48" text-anchor="middle" font-size="30" font-weight="bold">Алгоритм функции calc_bonus(x, y, z)</text>
+<ellipse cx="550" cy="105" rx="90" ry="38" fill="#e1f3e7" stroke="#286b43" stroke-width="3"/><text x="550" y="113" text-anchor="middle">Начало</text>
+<rect class="node" x="420" y="180" width="260" height="70" rx="18"/><text x="550" y="223" text-anchor="middle">res = 0</text>
+<path class="line" d="M550 143 V180"/>
+<polygon class="decision" points="550,290 700,370 550,450 400,370"/><text x="550" y="378" text-anchor="middle">x &gt; 1000?</text><path class="line" d="M550 250 V290"/>
+<text x="720" y="357" class="small">Да</text><text x="340" y="357" class="small">Нет</text>
+<polygon class="decision" points="820,480 960,555 820,630 680,555"/><text x="820" y="563" text-anchor="middle">Есть следующий</text><text x="820" y="590" text-anchor="middle">месяц?</text><path class="line" d="M700 370 H820 V480"/>
+<polygon class="decision" points="820,690 950,755 820,820 690,755"/><text x="820" y="763" text-anchor="middle">z == 1?</text><path class="line" d="M820 630 V690"/>
+<rect class="node" x="875" y="850" width="200" height="75" rx="16"/><text x="975" y="895" text-anchor="middle">res += x * 0.15</text><path class="line" d="M950 755 H975 V850"/><text x="965" y="737" class="small">Да</text>
+<polygon class="decision" points="650,990 780,1055 650,1120 520,1055"/><text x="650" y="1063" text-anchor="middle">z == 2?</text><path class="line" d="M820 820 V955 H650 V990"/><text x="800" y="940" class="small">Нет</text>
+<rect class="node" x="420" y="1160" width="220" height="70" rx="16"/><text x="530" y="1203" text-anchor="middle">res += x * 0.10</text><path class="line" d="M650 1120 V1140 H530 V1160"/><text x="670" y="1143" class="small">Да</text>
+<rect class="node" x="150" y="1160" width="220" height="70" rx="16"/><text x="260" y="1203" text-anchor="middle">res += x * 0.05</text><path class="line" d="M520 1055 H260 V1160"/><text x="430" y="1037" class="small">Нет</text>
+<path class="line" d="M975 925 V950 H1040 V555 H960"/><path class="line" d="M530 1230 V1260 H820 V630"/>
+<polygon class="decision" points="250,480 390,555 250,630 110,555"/><text x="250" y="563" text-anchor="middle">y &gt; 10?</text><path class="line" d="M400 370 H250 V480"/>
+<rect class="node" x="20" y="700" width="250" height="80" rx="18"/><text x="145" y="748" text-anchor="middle">res = x * y * 0.02</text><path class="line" d="M250 630 V700"/><text x="275" y="665" class="small">Да</text>
+<rect class="node" x="300" y="700" width="250" height="80" rx="18"/><text x="425" y="748" text-anchor="middle">res = x * y * 0.01</text><path class="line" d="M250 630 H425 V700"/><text x="450" y="665" class="small">Нет</text>
+<path class="line" d="M145 780 V1260 H550"/><path class="line" d="M425 780 V1260 H550"/>
+<rect class="node" x="420" y="1260" width="260" height="1" rx="0" fill="none" stroke="none"/>
+<ellipse cx="550" cy="1290" rx="95" ry="28" fill="#e1f3e7" stroke="#286b43" stroke-width="3"/><text x="550" y="1298" text-anchor="middle">Возврат res</text>
+</svg>
