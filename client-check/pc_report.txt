@@ -1,0 +1,375 @@
+﻿Диагностика компьютера
+======================
+
+Операционная система
+Название: Майкрософт Windows 11 Pro для рабочих станций
+Версия: 10.0.26200
+
+Процессор
+Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz
+
+Оперативная память
+Всего памяти: 7 ГБ
+Свободно памяти: 0 ГБ
+
+Диск C
+Общий размер: 110 ГБ
+Свободно: 0 ГБ
+
+Установленные программы
+-----------------------
+.NET for Android Templates (x64)
+.NET MAUI SDK (x64)
+.NET MAUI Templates (x64)
+Application Verifier x64 External Package (DesktopEditions)
+Application Verifier x64 External Package (OnecoreUAP)
+Arena Breakout: Infinite
+AutoHotkey
+ClickOnce Bootstrapper Package for Microsoft .NET Framework
+Counter-Strike 2
+Counter-Strike:Global Offensive
+Dead by Daylight
+DiagnosticsHub_CollectionService
+Dota 2
+EA app
+Entity Framework 6.5.0 Tools  for Visual Studio 2022
+Epic Games Launcher
+fifine Genie 1.6.84
+GeoGuessr Steam Edition
+Geometry Dash
+Happ - Proxy Utility 4.3.0(610)
+icecap_collection_neutral
+icecap_collection_x64
+IntelliTraceProfilerProxy
+Kits Configuration Installer
+MECCHA CHAMELEON
+Microsoft .NET 10.0 Templates 10.0.203 x64
+Microsoft .NET 8.0 Templates 8.0.420 (x64)
+Microsoft .NET AppHost Pack - 10.0.7 (x64)
+Microsoft .NET AppHost Pack - 10.0.7 (x64_arm64)
+Microsoft .NET AppHost Pack - 10.0.7 (x64_x86)
+Microsoft .NET AppHost Pack - 8.0.26 (x64)
+Microsoft .NET AppHost Pack - 8.0.26 (x64_arm64)
+Microsoft .NET AppHost Pack - 8.0.26 (x64_x86)
+Microsoft .NET Framework 4.6.2 Targeting Pack
+Microsoft .NET Framework 4.7.1 Doc Redirected Targeting Pack (ENU) (русский)
+Microsoft .NET Framework 4.7.1 Targeting Pack
+Microsoft .NET Framework 4.7.2 Targeting Pack
+Microsoft .NET Framework 4.8 SDK
+Microsoft .NET Framework 4.8 Targeting Pack
+Microsoft .NET Host - 10.0.7 (x64)
+Microsoft .NET Host - 10.0.7 (x86)
+Microsoft .NET Host FX Resolver - 10.0.7 (x64)
+Microsoft .NET Host FX Resolver - 10.0.7 (x86)
+Microsoft .NET Runtime - 10.0.7 (x64)
+Microsoft .NET Runtime - 10.0.7 (x86)
+Microsoft .NET Runtime - 8.0.26 (x64)
+Microsoft .NET Runtime - 8.0.26 (x86)
+Microsoft .NET SDK 10.0.203 (x64) from Visual Studio
+Microsoft .NET Standard Targeting Pack - 2.1.0 (x64)
+Microsoft .NET Targeting Pack - 10.0.7 (x64)
+Microsoft .NET Targeting Pack - 10.0.7 (x86)
+Microsoft .NET Targeting Pack - 8.0.26 (x64)
+Microsoft .NET Targeting Pack - 8.0.26 (x86)
+Microsoft .NET Toolset 10.0.203 (x64)
+Microsoft ASP.NET Core 8.0.26 Shared Framework (x64)
+Microsoft ASP.NET Core 8.0.26 Shared Framework (x86)
+Microsoft ASP.NET Core 8.0.26 Targeting Pack (x64)
+Microsoft ASP.NET Core 8.0.26 Targeting Pack (x86)
+Microsoft ASP.NET Core Module for IIS Express
+Microsoft ASP.NET Core Module V2 for IIS Express
+Microsoft ASP.NET Core Runtime - 10.0.7 (x64)
+Microsoft ASP.NET Core Runtime - 10.0.7 (x86)
+Microsoft ASP.NET Core Targeting Pack - 10.0.7 (x64)
+Microsoft ASP.NET Core Targeting Pack - 10.0.7 (x86)
+Microsoft ASP.NET Diagnostic Pack for Visual Studio
+Microsoft ASP.NET Web Tools Packages 18.0 - ENU
+Microsoft ASP.NET Web Tools Packages 18.0 - RUS
+Microsoft Command Line Utilities 15 for SQL Server
+Microsoft Edge
+Microsoft Exchange Web Services Managed API 2.1
+Microsoft NetStandard SDK
+Microsoft ODBC Driver 17 for SQL Server
+Microsoft Office LTSC профессиональный плюс 2024 - ru-ru
+Microsoft SQL Server 2025 LocalDB
+Microsoft System CLR Types для SQL Server 2019
+Microsoft TestPlatform SDK Local Feed
+Microsoft Visual C++ 2005 Redistributable
+Microsoft Visual C++ 2005 Redistributable (x64)
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
+Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219
+Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.21005
+Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.21005
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.52.37025
+Microsoft Visual C++ 2022 X64 Debug Runtime - 14.50.35719
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.52.37025
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.52.37025
+Microsoft Visual C++ 2022 X86 Debug Runtime - 14.50.35719
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.52.37025
+Microsoft Visual C++ v14 Redistributable (x64) - 14.52.37025
+Microsoft Visual C++ v14 Redistributable (x86) - 14.52.37025
+Microsoft Visual Studio Installer
+Microsoft Visual Studio Setup Configuration
+Microsoft Visual Studio Setup WMI Provider
+Microsoft Web Deploy 4.0
+Microsoft Windows Application Compatibility Fix Database
+Microsoft Windows Communication Foundation Diagnostic Pack for x86
+Microsoft Windows Desktop Runtime - 10.0.7 (x64)
+Microsoft Windows Desktop Runtime - 10.0.7 (x86)
+Microsoft Windows Desktop Runtime - 8.0.26 (x64)
+Microsoft Windows Desktop Runtime - 8.0.26 (x86)
+Microsoft Windows Desktop Targeting Pack - 10.0.7 (x64)
+Microsoft Windows Desktop Targeting Pack - 10.0.7 (x86)
+Microsoft Windows Desktop Targeting Pack - 8.0.26 (x64)
+Microsoft Windows Desktop Targeting Pack - 8.0.26 (x86)
+Microsoft Workflow Debugger v1.0 for amd64
+Microsoft Workflow Debugger v1.0 for x86
+Microsoft Workflow Diagnostic Pack for x64
+Microsoft XNA Framework Redistributable 4.0
+Microsoft.Android.Ref.36 (x64)
+Microsoft.Android.Runtime.36.android (x64)
+Microsoft.Android.Runtime.CoreCLR.36.android-arm64 (x64)
+Microsoft.Android.Runtime.CoreCLR.36.android-x64 (x64)
+Microsoft.Android.Runtime.Mono.36.android-arm (x64)
+Microsoft.Android.Runtime.Mono.36.android-arm64 (x64)
+Microsoft.Android.Runtime.Mono.36.android-x64 (x64)
+Microsoft.Android.Runtime.Mono.36.android-x86 (x64)
+Microsoft.Android.Runtime.NativeAOT.36.android-arm64 (x64)
+Microsoft.Android.Runtime.NativeAOT.36.android-x64 (x64)
+Microsoft.Android.Sdk.Windows (x64)
+Microsoft.AspNetCore.Components.WebView.Maui (x64)
+Microsoft.iOS.Ref.net10.0_26.2 (x64)
+Microsoft.iOS.Runtime.ios.net10.0_26.2 (x64)
+Microsoft.iOS.Runtime.ios-arm64.net10.0_26.2 (x64)
+Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_26.2 (x64)
+Microsoft.iOS.Runtime.iossimulator-x64.net10.0_26.2 (x64)
+Microsoft.iOS.Sdk.net10.0_26.0 (x64)
+Microsoft.iOS.Sdk.net10.0_26.2 (x64)
+Microsoft.iOS.Sdk.net9.0_18.0 (x64)
+Microsoft.iOS.Sdk.net9.0_26.2 (x64)
+Microsoft.iOS.Templates (x64)
+Microsoft.iOS.Windows.Sdk.net10.0_26.0 (x64)
+Microsoft.iOS.Windows.Sdk.net10.0_26.2 (x64)
+Microsoft.iOS.Windows.Sdk.net9.0_18.0 (x64)
+Microsoft.iOS.Windows.Sdk.net9.0_26.2 (x64)
+Microsoft.MacCatalyst.Ref.net10.0_26.2 (x64)
+Microsoft.MacCatalyst.Runtime.maccatalyst.net10.0_26.2 (x64)
+Microsoft.MacCatalyst.Runtime.maccatalyst-arm64.net10.0_26.2 (x64)
+Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net10.0_26.2 (x64)
+Microsoft.MacCatalyst.Sdk.net10.0_26.0 (x64)
+Microsoft.MacCatalyst.Sdk.net10.0_26.2 (x64)
+Microsoft.MacCatalyst.Sdk.net9.0_18.0 (x64)
+Microsoft.MacCatalyst.Sdk.net9.0_26.2 (x64)
+Microsoft.MacCatalyst.Templates (x64)
+Microsoft.Maui.Controls (x64)
+Microsoft.Maui.Controls.Build.Tasks (x64)
+Microsoft.Maui.Controls.Core (x64)
+Microsoft.Maui.Controls.Xaml (x64)
+Microsoft.Maui.Core (x64)
+Microsoft.Maui.Essentials (x64)
+Microsoft.Maui.Graphics (x64)
+Microsoft.Maui.Graphics.Win2D.WinUI.Desktop (x64)
+Microsoft.Maui.Resizetizer (x64)
+Microsoft.NET.Runtime.MonoAOTCompiler.Task (x64)
+Microsoft.NET.Runtime.MonoTargets.Sdk (x64)
+Microsoft.NET.Sdk.Android.Manifest-10.0.100 (x64)
+Microsoft.NET.Sdk.iOS.Manifest-10.0.100 (x64)
+Microsoft.NET.Sdk.MacCatalyst.Manifest-10.0.100 (x64)
+Microsoft.NET.Sdk.macOS.Manifest-10.0.100 (x64)
+Microsoft.NET.Sdk.Maui.Manifest-10.0.100 (x64)
+Microsoft.NET.Sdk.tvOS.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Emscripten.Current.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Emscripten.net6.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Emscripten.net7.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Emscripten.net8.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Emscripten.net9.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Mono.Toolchain.Current.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Mono.Toolchain.net6.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Mono.Toolchain.net7.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Mono.Toolchain.net8.Manifest-10.0.100 (x64)
+Microsoft.NET.Workload.Mono.Toolchain.net9.Manifest-10.0.100 (x64)
+Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.android-arm (x64)
+Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.android-arm64 (x64)
+Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.android-x64 (x64)
+Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.android-x86 (x64)
+Microsoft.NETCore.App.Runtime.Mono.android-arm (x64)
+Microsoft.NETCore.App.Runtime.Mono.android-arm64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.android-x64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.android-x86 (x64)
+Microsoft.NETCore.App.Runtime.Mono.ios-arm64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64 (x64)
+Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64 (x64)
+MSI Development Tools
+Need for Speed™ Most Wanted
+Nocturnal
+NVIDIA AIUser Container
+NVIDIA App 11.0.9.585
+NVIDIA App driver settings
+NVIDIA Backend
+NVIDIA Container
+NVIDIA FrameView SDK 1.9.12728.38614306
+NVIDIA Install Application
+NVIDIA LocalSystem Container
+NVIDIA MessageBus 3 for NvApp
+NVIDIA NvDLISR
+NVIDIA Session Container
+NVIDIA ShadowPlay 11.0.9.0
+NVIDIA Telemetry Client
+NVIDIA USBC Driver 1.52.831.832
+NVIDIA User Container
+NVIDIA Virtual Audio 4.92.0.0
+NVIDIA Watchdog Plugin for NvContainer
+NVIDIA Аудиодрайвер HD 1.4.6.3
+NVIDIA Графический драйвер 616.64
+NVIDIA Системное программное обеспечение PhysX 9.26.0703
+Office 16 Click-to-Run Extensibility Component
+Office 16 Click-to-Run Licensing Component
+Office 16 Click-to-Run Localization Component
+OpenAL
+PEAK
+POSTAL 2
+PostgreSQL 16
+PunkBuster Services
+Red Dead Redemption 2
+REDlauncher
+Remoted iOS Simulator for Visual Studio
+Rockstar Games Launcher
+Rockstar Games SDK
+SDK ARM64 Additions
+SDK ARM64 Redistributables
+sptools_Microsoft.VisualStudio.OfficeDeveloperTools.Msi
+sptools_Microsoft.VisualStudio.Vsto.Msi
+sptools_Microsoft.VisualStudio.Vsto.Msi.Resources
+sptools_Microsoft.VisualStudio.Vsto.Msi.x64
+Steam
+The Binding of Isaac: Rebirth
+The Long Dark
+Ubisoft Connect
+Universal CRT Extension SDK
+Universal CRT Headers Libraries and Sources
+Universal CRT Redistributable
+Universal CRT Tools x64
+Universal CRT Tools x86
+Universal General MIDI DLS Extension SDK
+vcpp_crt.redist.clickonce
+Visual C++ Library CRT Appx Package
+Visual C++ Library CRT Appx Resource Package
+Visual C++ Library CRT ARM64 Appx Package
+Visual C++ Library CRT Desktop Appx Package
+Visual Studio Community 2026
+VS Immersive Activate Helper
+VS JIT Debugger
+VS Script Debugging Common
+VS WCF Debugging
+vs_BlendMsi
+vs_clickoncebootstrappermsi
+vs_clickoncebootstrappermsires
+vs_clickoncesigntoolmsi
+vs_codecoveragemsi
+vs_communitymsires
+vs_communitysharedmsi
+vs_communityx64msi
+vs_CoreEditorFonts
+vs_devenvsharedmsi
+vs_devenx64vmsi
+vs_filehandler_amd64
+vs_filehandler_x86
+vs_FileTracker_Singleton
+vs_githubprotocolhandlermsi
+vs_Graphics_Singletonx64
+vs_Graphics_Singletonx86
+vs_minshellinteropsharedmsi
+vs_minshellinteropx64msi
+vs_minshellmsires
+vs_minshellsharedmsi
+vs_minshellx64msi
+vs_SQLClickOnceBootstrappermsi
+vs_tipsmsi
+vs_vswebprotocolselectormsi
+vs_vswebprotocolselectormsires
+Wallpaper Engine
+WifiAutoInstall version 2.0.0.8
+WinAppDeploy
+Windows App Certification Kit Native Components
+Windows App Certification Kit SupportedApiList x86
+Windows App Certification Kit x64
+Windows App Certification Kit x64 (OnecoreUAP)
+Windows Desktop Extension SDK
+Windows Desktop Extension SDK Contracts
+Windows IoT Extension SDK
+Windows IoT Extension SDK Contracts
+Windows Mobile Extension SDK
+Windows Mobile Extension SDK Contracts
+Windows SDK
+Windows SDK AddOn
+Windows SDK ARM64 Desktop Tools
+Windows SDK Desktop Headers arm64
+Windows SDK Desktop Headers x64
+Windows SDK Desktop Headers x86
+Windows SDK Desktop Libs arm64
+Windows SDK Desktop Libs x64
+Windows SDK Desktop Libs x86
+Windows SDK Desktop Tools arm64
+Windows SDK Desktop Tools x64
+Windows SDK Desktop Tools x86
+Windows SDK DirectX x64 Remote
+Windows SDK DirectX x86 Remote
+Windows SDK EULA
+Windows SDK Facade Windows WinMD Versioned
+Windows SDK for Windows Store Apps
+Windows SDK for Windows Store Apps Contracts
+Windows SDK for Windows Store Apps DirectX x86 Remote
+Windows SDK for Windows Store Apps Headers
+Windows SDK for Windows Store Apps Headers OnecoreUap
+Windows SDK for Windows Store Apps Libs
+Windows SDK for Windows Store Apps Metadata
+Windows SDK for Windows Store Apps Tools
+Windows SDK for Windows Store Managed Apps Libs
+Windows SDK Modern Non-Versioned Developer Tools
+Windows SDK Modern Versioned Developer Tools
+Windows SDK OnecoreUap Headers arm64
+Windows SDK OnecoreUap Headers x64
+Windows SDK OnecoreUap Headers x86
+Windows SDK Redistributables
+Windows SDK Signing Tools
+Windows Software Development Kit - Windows 10.0.26100.7705
+Windows Team Extension SDK
+Windows Team Extension SDK Contracts
+windows_toolscorepkg
+WinRT Intellisense Desktop - en-us
+WinRT Intellisense Desktop - Other Languages
+WinRT Intellisense IoT - en-us
+WinRT Intellisense IoT - Other Languages
+WinRT Intellisense Mobile - en-us
+WinRT Intellisense PPI - en-us
+WinRT Intellisense PPI - Other Languages
+WinRT Intellisense UAP - en-us
+WinRT Intellisense UAP - Other Languages
+Workflow Manager Client 1.0
+Workflow Manager Tools 1.0 for Visual Studio
+WPT Redistributables
+WPTx64 (DesktopEditions)
+WPTx64 (OnecoreUAP)
+Накопительный пакет обновления Microsoft .NET Framework Intellisense для Visual Studio (Русский)
+Пакет SDK для Microsoft .NET Framework 4.8 (Русский)
+Пакет нацеливания Microsoft .NET Framework 4.7.2 (Русский)
+Пакет нацеливания Microsoft .NET Framework 4.8 (Русский)
+Среда выполнения Microsoft Edge WebView2 Runtime
+Целевой пакет Microsoft .NET Framework 4.6.2 (Русский)
+
+Отчёт сохранён
